@@ -1,0 +1,6 @@
+{
+  "name": "JK Spicy Dosa Cafe",
+  "description": "Premium luxury restaurant website for JK Spicy Dosa Cafe with CMS for menu and gallery management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
